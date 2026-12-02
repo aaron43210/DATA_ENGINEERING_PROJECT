@@ -134,6 +134,7 @@ resource "aws_ecs_task_definition" "api" {
       { name = "AWS_DEFAULT_REGION", value = var.aws_region },
       { name = "GOOGLE_CLIENT_ID", value = var.google_client_id },
       { name = "ROOT_PATH", value = "/api" },
+      { name = "ENV", value = "prod" },
     ]
     secrets = [
       { name = "POSTGRES_PASSWORD", valueFrom = aws_secretsmanager_secret.platform["postgres_password"].arn },

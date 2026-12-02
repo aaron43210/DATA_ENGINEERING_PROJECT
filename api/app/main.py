@@ -38,6 +38,10 @@ app = FastAPI(
     # Behind two proxies Starlette's slash redirects point at http:// and drop /api,
     # so SlashTolerance below resolves the alternate form internally instead.
     redirect_slashes=False,
+    # Hide interactive docs and the schema in production so the API surface is not advertised.
+    docs_url=None if os.environ.get("ENV") == "prod" else "/docs",
+    redoc_url=None,
+    openapi_url=None if os.environ.get("ENV") == "prod" else "/openapi.json",
 )
 
 # CORS configuration — explicit allowlist from env (never "*" with credentials).
