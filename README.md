@@ -134,7 +134,7 @@ This project was built collaboratively. Each member owned specific architectural
 
 - **Fidal** 
   - Role: Redpanda Administration, Infrastructure, Monitoring Rules
-  - GitHub: [Insert GitHub Profile Link Here]
+  - GitHub: [https://github.com/fidalgovind]
 
 - **Adhityan** 
   - Role: Airflow (OSM), Grafana Dashboards, Pytest Suites
