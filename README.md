@@ -120,22 +120,22 @@ cd api && pip install -r requirements.txt pytest httpx && PYTHONPATH=. pytest -q
 
 This project was built collaboratively. Each member owned specific architectural components and microservices to ensure clear interface contracts and separation of concerns.
 
-- **Aaron** 
+- **Aaron**
   - Role: FastAPI Core, dbt Models, Redpanda Producers, Airflow ETL
   - GitHub: [Insert GitHub Profile Link Here]
 
-- **Lubaba** 
+- **Lubaba**
   - Role: FastAPI (GraphQL), Flink Stream Algorithms, CI/CD, Testing
-  - GitHub: [Insert GitHub Profile Link Here]
+  - GitHub: [https://github.com/lubabasadiyanp]
 
-- **Angel** 
+- **Angel**
   - Role: Infrastructure, dbt Spatial Models, Flink Plumbing
   - GitHub: [Insert GitHub Profile Link Here]
 
-- **Fidal** 
+- **Fidal**
   - Role: Redpanda Administration, Infrastructure, Monitoring Rules
-  - GitHub: [https://github.com/fidalgovind]
+  - GitHub: [fidalgovind](https://github.com/fidalgovind)
 
-- **Adhityan** 
+- **Adhityan**
   - Role: Airflow (OSM), Grafana Dashboards, Pytest Suites
   - GitHub: [Insert GitHub Profile Link Here]
